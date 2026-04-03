@@ -7,6 +7,10 @@ export default function Footer() {
     <View style={{ backgroundColor: "#111827", paddingVertical: 48, paddingHorizontal: 24 }}>
       
       {/* 1. About section */}
+
+
+
+      
       <View style={{ marginBottom: 40 }}>
         <Text style={{ fontSize: 24, fontWeight: "bold", color: "white", marginBottom: 16 }}>
           Travel<Text style={{ color: "#f97316" }}>Mate</Text>
